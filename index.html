@@ -1,0 +1,115 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Оксана · Мой канал | SynLife Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f3ed;color:#243f39;font:17px/1.5 system-ui,sans-serif}main{max-width:820px;margin:auto;padding:20px 4% 60px}header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{font-size:14px}b{letter-spacing:.06em}h1,h2{font:normal clamp(32px,5vw,47px)/1.1 Georgia;margin:18px 0 12px}h2{font-size:31px}p{margin:10px 0 20px}small,#status{font-size:14px;color:#51655e}article{background:white;border-radius:18px;padding:clamp(16px,4vw,32px);margin:18px 0;box-shadow:0 4px 20px #42311909}fieldset{border:0;padding:0;min-width:0;margin:28px 0 0}legend{font-weight:600;padding:0;margin-bottom:9px}textarea,button,.chip{font:inherit;border:1px solid #c8d3cd;border-radius:12px;padding:10px 14px;background:white;color:inherit}textarea{width:100%;resize:vertical;display:block;background:#fcfcfa;margin-top:8px}button,.chip{cursor:pointer;font-size:16px;display:inline-block}button:hover,.chip:hover{border-color:#215648}button.active,.go{background:#214e43;color:white}button:disabled{opacity:.45}nav{justify-content:flex-start;gap:6px;margin-top:22px}nav button{font-size:14px;padding:8px 10px}.chip{margin:3px 4px 3px 0}.chip:has(:checked){background:#e2eee6;border-color:#48765c}input{accent-color:#215648;margin-right:8px}aside{border-left:3px solid #b87248;padding-left:14px;margin:20px 0}progress{width:100%;accent-color:#b87248;height:7px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}#status{margin-top:12px}details{margin-top:25px}summary{cursor:pointer}
+.cover{margin:22px 0;padding:clamp(20px,5vw,46px);background:#193f39;color:#fff7e7;outline:1px dashed #d1b582;outline-offset:-9px;border-radius:20px}.cover b,.scene b{font-size:12px;letter-spacing:.13em}.cover div{color:#f7d8a4;font:italic 21px Georgia}.cover h1{font-size:clamp(26px,6.6vw,52px);overflow-wrap:anywhere}.scene{padding:20px;background:#faf3e9;border-radius:12px}.scene i{font-size:15px;color:#685741}li{margin:16px 0}ol{padding-left:24px}li::marker{color:#9e4e30;font-weight:bold}h2{overflow-wrap:anywhere}button:disabled{cursor:default}#gap button,#remain button,.mic{margin:10px 0;color:#804723;border-color:#bc8d68}.mic.live{color:white;background:#9c382b}fieldset:target,fieldset.mark{outline:2px solid #bc8d68;outline-offset:6px;border-radius:8px}.hint{display:block;color:#734322}nav button{flex-grow:1}</style><main><header><b>SynLife Studio</b><span>Знакомство · YouTube</span></header>
+<section class="cover"><b>ОКСАНА &nbsp; / &nbsp; ЭСКИЗ КАНАЛА</b><h1>Психология по индивидуальным меркам</h1><div>«Главное, чтобы костюмчик сидел!»</div></section>
+<p>Оксана, ещё до нашей первой съёмки мы представили вас в собственной мастерской. Как вам роль психолога-портного? Давайте примерим её вместе.</p>
+<aside>Ответьте на все 26 вопросов. В вопросах с вариантами достаточно выбрать ответ или написать свой. Если тема личная, можно прямо сказать «Оставлю за кадром». Черновик можно сохранить в любой момент.</aside>
+<details open><summary>Как отвечать голосом</summary><p>Нажмите «🎙 Наговорить», разрешите микрофон, говорите и нажмите «Остановить». Проверьте текст. Повторная диктовка добавит слова в конец ответа. Если кнопка недоступна, коснитесь поля и нажмите микрофон на клавиатуре телефона.</p><small>Анкета сохраняет текст. Браузер может передавать звук службе распознавания речи. Не диктуйте пароли, коды и чужие личные данные.</small></details>
+<nav></nav><progress value="0"></progress><small id=count></small>
+<div id=gap></div><article id=panel></article><footer><button id=prev>← Назад</button><button id=next class=go>Дальше →</button></footer>
+<div id=status></div><hr style="border:0;border-top:1px solid #d5d8ce;margin:24px 0">
+<h2>Передать Елене</h2><div id=remain aria-live=polite></div><p>Скачайте файл с ответами и отправьте его Елене в сообщении. Можно также скопировать ответы и вставить их в переписку. Ничего не отправляется автоматически.</p>
+<footer><button id=save class=go>Скачать ответы</button><button id=copy>Скопировать ответы</button></footer><textarea id=fallback hidden style="display:none" rows=8 readonly></textarea>
+<details><summary>Как продолжить на другом устройстве?</summary><p>Сохраните черновик, перенесите его вместе с анкетой и загрузите здесь. Храните его у себя.</p><button id=draft>Скачать черновик</button> <button id=load>Открыть черновик</button><input id=file type=file accept=".json" hidden></details></main>
+<script>
+const scene="<div class=\"scene\"><b>ПЕРВЫЙ SHORTS · ОКОЛО 30 СЕКУНД</b><h2>А вам в нём удобно?</h2><i>Вы в мастерской. Поправляете плечо пиджака на манекене, поворачиваетесь к камере.</i>\n<p>— Главное, чтобы костюмчик сидел! А вы в нём руки поднять можете?</p>\n<p>Бывает, женщина на примерке стоит вот так, по струнке. «А вы попробуйте себя обнять», — говорю. И тут же тянет в спине.</p>\n<p>Вот и в жизни. Хорошая дочь, прекрасная жена, незаменимый сотрудник. Всем нравится, как на вас всё это сидит.</p>\n<p>А вам самой-то удобно?</p></div>\n<p><small>Это пробный сценарий. Сцену на примерке мы придумали. Если у вас есть своя история, с удовольствием возьмём её за основу.</small></p>\n<h2>Ещё четыре сюжета</h2>\n<ol><li>«А вы точно живёте свою жизнь? Или носите чужой размер?»<br><small>Сантиметровая лента в руках. Поговорим о том, чьими мерками мы измеряем свой успех.</small></li>\n<li>«Почему вам тесно в собственной жизни?»<br><small>Покажем, как выпускают припуск на шве. Где в вашем дне осталось место для себя?</small></li>\n<li>«Не всё, что вам не подходит, нужно переделывать под себя».<br><small>Вернём пиджак на вешалку. Вспомним, как трудно бывает отказаться от того, на что уже потрачено много сил.</small></li>\n<li>«Иногда достаточно распороть один неправильный шов».<br><small>Снимем один стежок крупным планом. Какую одну договорённость дома вы давно хотите пересмотреть?</small></li></ol>\n<h2>А если это целый канал?</h2><p>В коротких видео вы начинаете с детали из мастерской. В длинных выпусках «По индивидуальным меркам» разбираете одну жизненную историю. В прямом эфире «Примерочная» вместе со зрителями ищете разные решения одной ситуации.</p>\n<aside>Возможная фраза для знакомства<br><br>«Я Оксана. Когда я шью, мой первый вопрос — „А вам как удобнее?“ Знаете, в разговоре о жизни я бы начала с того же вопроса».</aside>";
+const groups=[
+['Примерка','Оксана в кадре','Представьте, что вы нажали на свой первый ролик.',
+['Как вам образ психолога-портного?','Что вы почувствовали, когда представили себя в кадре?',['Да, узнаю себя','Хочу попробовать с изменениями','Оставим шитьё для отдельных выпусков','Мне ближе другой образ']],
+['Какую фразу вы бы произнесли с удовольствием, а какую заменили бы?','Можно написать свой вариант или вспомнить случай из мастерской без имён.'],
+['Какой сюжет вам хочется снять первым?','Можно выбрать несколько или предложить свой.',['Костюмчик сидит','Чужой размер','Тесно в своей жизни','Пиджак на вешалке','Один шов']]],
+
+['Старт','Что увидит первый зритель','Подготовим название, описание и оформление канала.',
+['Как вас представить зрителям?','Напишите имя, фамилию или псевдоним именно так, как хотите видеть на экране. Если уже придумали название канала, добавьте его.'],
+['Чем вы занимаетесь сейчас и как называете свою работу?','Чему и где вы учились? Что из этого можно указать публично? Если используете слово «разбор», объясните его на простом примере.'],
+['Кто мог бы узнать себя в вашем первом видео?','Закончите фразу «Ко мне приходит человек и говорит…». Что он хочет изменить?'],
+['Что вы хотите предложить этому человеку уже сейчас?','Например, смотреть выпуски, задать вопрос или записаться на встречу. Как с вами можно связаться публично? Можно пока без контактов.'],
+['Какое фото поставить на канал?','Само фото пришлите Елене отдельно. Укажите, можно ли использовать его для оформления.',['Есть подходящий портрет','Выберем вместе','Нужно снять новый']],
+['Как поступим с отдельным аккаунтом Google?','Владелицей канала останетесь вы. Адрес можно придумать вместе. Пароль и коды вводите только вы.',['Создам сама','Создадим вместе','Уже подготовила отдельный аккаунт']]],
+['Истории','Что вам хочется рассказать','Расскажите о себе в нескольких фразах по каждому вопросу.',
+['Когда вы впервые подумали «Я хочу помогать людям как психолог»?','Где вы были, что произошло? Какая мысль осталась с вами после этого?'],
+['Вы шьёте. Есть ли в этой работе что-то, что помогает вам понимать людей?','Если вспомнился момент на примерке, расскажите без узнаваемых деталей. Хотите показывать эту сторону вашей жизни или оставить её за кадром?'],
+['Какой свой взгляд вы со временем изменили?','Что вы сказали бы себе прежней сегодня?'],
+['Что из личного опыта вы готовы обсуждать публично, а что оставим за кадром?','Например, возраст, семья, прошлые события. По умолчанию прежние записи встреч в публикации не включаем.']],
+['Ваш голос','Что бы вы сказали в ответ?','Ответьте на каждую реплику. Скажите первые две-три фразы, как сказали бы их вслух. Можно ответить вопросом, пошутить или поспорить.',
+['«Уже поздно начинать. Да и кто меня в моём возрасте будет слушать?»'],
+['«Я всем сказала, что мне так удобно. А мне совсем неудобно. Теперь как отыграть назад?»'],
+['«Я всё про себя понимаю. Почему же я опять сделала то же самое?»'],
+['А какие слова вы никогда не сказали бы человеку, даже если их часто слышите от других специалистов?']],
+['Образ','Какой вы хотите быть в кадре?','Можно выбрать несколько вариантов и дописать свой.',
+['За что люди ценят разговоры с вами?','Вспомните, что вам говорили после разговора.'],
+['Где вам было бы естественно записать первый ролик?','Какую одежду, цвета и детали вы выбрали бы? Что точно вам не подходит?',['За столом','В мастерской','В кресле','На прогулке','В студии']],
+['Какая подача вам ближе?','Можно назвать ведущую или канал и объяснить, что именно понравилось.',['Спокойная беседа','Прямой вопрос','Ирония','История из жизни','Разбор ситуации']],
+['Как готовы участвовать в съёмках?','Для использования цифрового образа или голоса отдельно согласуем условия.',['Сниматься самой','Записывать свой голос','Беседовать с Еленой','Обсудить аватар','Сначала попробовать без камеры']]],
+['Выпуски','С чего начнём?','Здесь можно наметить первый месяц работы.',
+['Какие три вопроса вы с удовольствием разобрали бы в коротких видео?','По возможности напишите их словами зрителей.'],
+['О чём вы готовы говорить целый эфир?','С какой истории начнём? Что человек сможет попробовать после эфира?'],
+['С какими темами вы работаете, а с какими направите человека к другому специалисту?'],
+['Как вам удобнее передавать идеи Елене и сколько времени в неделю вы готовы выделять?','Если захотите попробовать ChatGPT, чему вас научить в первую очередь?',['Голосовые сообщения','Заметки','Видео','Разговор с ChatGPT']],
+['По чему через три месяца вы поймёте, что стоило открыть канал?','Что порадует вас больше всего? Есть ли ещё пожелания к Елене?']]];
+const $=id=>document.getElementById(id),key='synlife-oksana-v2',total=groups.reduce((n,g)=>n+g.length-3,0);
+let a={},p=0;
+function valid(x){return x&&x.version===key&&x.answers&&typeof x.answers==='object'&&Object.values(x.answers).every(v=>typeof v.t==='string'&&Array.isArray(v.c)&&v.c.every(s=>typeof s==='string'))}
+try{let x=JSON.parse(localStorage.getItem(key));if(valid(x)){a=x.answers;p=Math.min(groups.length,Math.max(0,Number(x.p)||0))}}catch{}
+function json(){return JSON.stringify({version:key,answers:a,p})}
+function value(k){let v=a[k];return v?[v.c.join(', '),v.t.trim()].filter(Boolean).join('\n'):''}
+const keys=groups.flatMap((g,i)=>g.slice(3).map((q,j)=>i+'-'+j))
+let active=null,delivered=false
+function missing(){return keys.filter(k=>!value(k))}
+function ready(){return !active&&!missing().length}
+function update(){
+let m=missing(),n=total-m.length
+document.querySelector('progress').max=total;document.querySelector('progress').value=n
+$('count').textContent='Ответов '+n+' из '+total
+$('save').disabled=$('copy').disabled=!ready()
+document.querySelectorAll('nav button').forEach((b,i)=>{if(groups[i]){let left=m.filter(k=>k.startsWith(i+'-')).length;b.textContent=groups[i][0]+(left?' · '+left:' ✓')}})
+for(let id of ['gap','remain']){
+let el=$(id);el.replaceChildren()
+if(active)el.textContent='Идёт диктовка. Завершите её перед переходом.'
+else if(m.length){let b=document.createElement('button');b.textContent='Осталось '+m.length+' · К первому пропуску →';b.onclick=()=>jump(m[0]);el.append(b)}
+else el.textContent='Все ответы заполнены ✓ Можно скачать анкету.'}
+try{localStorage.setItem(key,json());$('status').textContent='Черновик сохранён в этом браузере.'}catch{$('status').textContent='Автосохранение недоступно. Скачайте черновик перед закрытием.'}}
+function jump(k){go(+k.split('-')[0]);let f=$('q'+k);f.classList.add('mark');f.scrollIntoView({block:'center'});f.querySelector('textarea').focus({preventScroll:true})}
+window.addEventListener('beforeunload',e=>{if(active||(!delivered&&keys.some(k=>value(k)))){e.preventDefault();e.returnValue=true}})
+function changed(){delivered=false;$('copy').textContent='Скопировать ответы';$('fallback').style.display='none'}
+function mic(f,z,q){
+const R=window.SpeechRecognition||window.webkitSpeechRecognition
+let b=document.createElement('button'),msg=document.createElement('small')
+b.className='mic';b.textContent=R?'🎙 Наговорить':'🎙 Диктовка с клавиатуры';msg.className='hint';msg.setAttribute('role','status');f.append(b,msg)
+let help='Нажмите в поле и включите микрофон на клавиатуре телефона. На Windows можно нажать Win + H.'
+b.onclick=()=>{
+if(!R){z.focus();msg.textContent=help;return}
+if(active){if(active.b===b){msg.textContent='Завершаю распознавание…';active.r.stop()}else active.b.scrollIntoView({block:'center'});return}
+let r,failed=false,heard=false
+function finish(){if(active?.b!==b)return;active=null;b.textContent='🎙 Наговорить';b.classList.remove('live');z.readOnly=false;if(!failed)msg.textContent=heard?'Проверьте распознанный текст.':'Не удалось расслышать. '+help;update()}
+try{
+r=new R();active={r,b};r.lang='ru-RU';r.continuous=true;r.interimResults=true
+b.textContent='■ Остановить';b.classList.add('live');z.readOnly=true;msg.textContent='Разрешите доступ к микрофону…';update()
+r.onstart=()=>{msg.textContent='Слушаю…'}
+let seen=new Set()
+r.onresult=e=>{if(active?.r!==r)return;let interim=''
+for(let i=e.resultIndex;i<e.results.length;i++){let x=e.results[i],str=x[0].transcript.trim();if(!x.isFinal){interim+=' '+str;continue}
+if(str&&!seen.has(i)){seen.add(i);heard=true;z.value=(z.value.trimEnd()+' '+str).trimStart();z.dispatchEvent(new Event('input'));z.scrollTop=z.scrollHeight}}
+msg.textContent=interim||'Слушаю…'}
+r.onerror=e=>{if(active?.r!==r)return;failed=true;msg.textContent=(e.error==='not-allowed'?'Микрофон недоступен. ':'Диктовка прервалась. ')+help;finish()}
+r.onend=()=>{if(active?.r===r)finish()};r.start()
+}catch{failed=true;finish();msg.textContent=help}
+}}
+function report(blank=false){let s=['SynLife Studio · Оксана · Мой канал'];groups.forEach(([l,h,d,...qs],i)=>{let b=[];qs.forEach(([q,t,c],j)=>{let v=value(i+'-'+j);if(blank||v)b.push([q,blank?t:'',blank&&c?c.join(' / '):'',blank?'Мой ответ __________________':v].filter(Boolean).join('\n'))});if(b.length)s.push(h.toUpperCase()+'\n\n'+b.join('\n\n'))});return s.join('\n\n')}
+function draw(){let nav=document.querySelector('nav');nav.replaceChildren();[...groups.map(g=>g[0]),'Проверить'].forEach((l,i)=>{let b=document.createElement('button');b.textContent=l;if(p===i)b.className='active';b.onclick=()=>go(i);nav.append(b)});
+let panel=$('panel');panel.replaceChildren();$('prev').disabled=!p;$('next').hidden=p===groups.length;
+if(p===groups.length){let pre=document.createElement('pre');pre.textContent=Object.keys(a).some(k=>value(k))?report():'Ответов пока нет. Выберите раздел выше.';panel.append(pre)}
+else{let [l,h,d,...qs]=groups[p];panel.innerHTML='<h2>'+h+'</h2><p>'+d+'</p>'+(p===0?scene:'');qs.forEach(([q,t,c],j)=>{let k=p+'-'+j,v=a[k]??={t:'',c:[]},f=document.createElement('fieldset');f.innerHTML='<legend>'+q+'</legend>';let boxes=[];let z=document.createElement('textarea');z.rows=c?2:4;z.placeholder=c?'Можно уточнить здесь…':'Ваш ответ…';z.setAttribute('aria-label',q);
+f.id='q'+k;function change(){changed();f.classList.remove('mark');v.t=z.value;v.c=boxes.filter(b=>b.checked).map(b=>b.value);update()}
+for(let opt of c||[]){let label=document.createElement('label'),b=document.createElement('input');b.type=(k==='1-5'||k==='0-0')?'radio':'checkbox';b.name=k;b.value=opt;b.checked=v.c.includes(opt);b.onchange=change;boxes.push(b);label.className='chip';label.append(b,opt);f.append(label)}
+if(t){let tip=document.createElement('div');tip.innerHTML='<small>'+t+'</small>';f.append(tip)}z.value=v.t;z.oninput=change;f.append(z);mic(f,z,q);panel.append(f)})}update()}
+function go(i){if(active){active.b.scrollIntoView({block:'center'});return}p=i;draw();document.querySelector('nav').scrollIntoView()}
+$('prev').onclick=()=>go(p-1);$('next').onclick=()=>go(p+1);
+function download(name,s){let link=document.createElement('a');link.download=name;link.href=URL.createObjectURL(new Blob([s],{type:'text/plain;charset=utf-8'}));link.click();setTimeout(()=>URL.revokeObjectURL(link.href),30000)}
+$('save').onclick=()=>{if(!ready())return;download('Оксана — ответы.txt','\ufeff'+report());delivered=true};$('draft').onclick=()=>download('Оксана — черновик.json',json());
+$('copy').onclick=async()=>{if(!ready())return;try{await navigator.clipboard.writeText(report());delivered=true;$('copy').textContent='Скопировано'}catch{let t=$('fallback');t.style.display='block';t.value=report();t.select()}};
+$('load').onclick=()=>{if(!active)$('file').click()};$('file').onchange=async e=>{try{let x=JSON.parse(await e.target.files[0].text());if(!valid(x))throw Error();if(confirm('Заменить текущие ответы черновиком из файла?')){changed();a=x.answers;go(0)}}catch{alert('Выберите черновик этой анкеты в формате JSON.')}e.target.value=''};draw()
+</script></html>
+
+
